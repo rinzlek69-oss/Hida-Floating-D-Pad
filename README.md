@@ -1,94 +1,103 @@
-# Hida Floating D-pad
+# Hida Floating D-Pad
 
-An on-screen D-pad that floats over whatever app you're using and works like a TV remote.
+<p align="center">
+  <img src="docs/logo.png" width="400" alt="Hida Floating D-Pad">
+</p>
 
-It was built for using **TiviMate** on a tablet. TiviMate is an Android TV app designed
-around a physical remote, and driving it by touch is awkward — parts of the EPG guide are
-effectively unreachable. This pad sends genuine remote-control button presses, so apps
-respond to it exactly as they would to real hardware.
+<p align="center">
+  <img src="docs/screenshot.png" width="300" alt="Tampilan aplikasi">
+</p>
 
-Nothing about it is TiviMate-specific. It works with anything that expects a remote.
+D-pad di layar yang melayang di atas aplikasi apa pun yang sedang kamu pakai dan berfungsi
+seperti remote TV.
 
-## What it does
+Banyak aplikasi Android TV dirancang untuk remote fisik, sehingga sulit atau mustahil
+dioperasikan lewat sentuhan di HP atau tablet. D-pad ini mengirim penekanan tombol remote yang
+asli, sehingga aplikasi merespons persis seperti terhadap remote sungguhan.
 
-- **Up, Down, Left, Right, Select and Back**
-- Drag it anywhere on screen, then lock it in place once it's where you want it
-- Collapse it to a small bubble when it's in the way, tap to bring it back
-- Three layouts: cross, horizontal row, or vertical column
-- Adjustable size, opacity and haptics
-- Hold an arrow to scroll, with adjustable repeat speed
-- Remap any button if an app expects a different key
-- Quick Settings tile to show and hide it
+## Fitur
 
-## What you need
+- Tombol **Atas, Bawah, Kiri, Kanan, OK, Back, Home, dan Menu**
+- Geser ke mana saja di layar lewat bagian **Geser** di bagian atas D-pad
+- D-pad selalu tetap berada di dalam layar, termasuk saat layar berputar
+- Jika D-pad terlepas atau keluar layar, aplikasi memasangnya kembali secara otomatis
+- Tombol **✕** untuk menutup D-pad, dan tombol **Tampilkan D-pad** di menu utama untuk
+  memunculkannya lagi di posisi awal
+- Tampilan menu bertema gelap yang menunjukkan status izin dan Shizuku
 
-An Android 10 device or newer, and **[Shizuku]**.
+## Yang kamu butuhkan
 
-Android doesn't let an ordinary app send button presses to other apps — that's a
-privileged operation, and a normal installed app can't do it. Shizuku is a well-known
-helper that grants exactly that privilege, without root. It's free and on the Play Store.
+Perangkat Android 8.0 atau lebih baru, dan **[Shizuku]**.
 
-The catch worth knowing up front: **Shizuku stops every time your device reboots** and has
-to be started again. It takes about ten seconds and doesn't need a computer.
+Android tidak mengizinkan aplikasi biasa mengirim penekanan tombol ke aplikasi lain — itu
+operasi yang memerlukan hak istimewa (privileged), dan aplikasi biasa yang terpasang tidak
+bisa melakukannya. Shizuku adalah aplikasi pembantu yang terkenal dan memberikan hak istimewa
+tersebut, tanpa root. Gratis dan tersedia di Play Store.
 
-## Setting up
+Cara menjalankan Shizuku tanpa komputer (lihat di bawah) membutuhkan **Android 11 atau lebih
+baru**.
 
-1. Install [Shizuku] from the Play Store.
-2. Start Shizuku (see below).
-3. Install floating-dpad.
-4. Open it and grant **Display over other apps**.
-5. Shizuku will ask whether to give floating-dpad access — allow it.
-6. Turn on **Show the D-pad**, then open the app you want to control.
+Hal yang perlu diketahui sejak awal: **Shizuku berhenti setiap kali perangkat di-reboot** dan
+harus dijalankan lagi. Hanya butuh sekitar sepuluh detik dan tidak memerlukan komputer.
 
-## Starting Shizuku, and restarting it after a reboot
+## Pengaturan
 
-No computer or cable required:
+1. Pasang [Shizuku] dari Play Store.
+2. Jalankan Shizuku (lihat bagian di bawah).
+3. Pasang Hida Floating D-Pad.
+4. Buka aplikasinya. Di Android 13 ke atas, izinkan notifikasi saat diminta.
+5. Ketuk **1. Izinkan tampil di atas aplikasi lain**, lalu aktifkan izinnya.
+6. Ketuk **2. Beri izin Shizuku**, lalu izinkan saat Shizuku menanyakan.
+7. Ketuk **3. Tampilkan D-pad**, lalu buka aplikasi yang ingin kamu kendalikan.
 
-1. **Settings → Developer options → Wireless debugging**, switch it on.
-2. Open **Shizuku** and tap **Start via Wireless debugging**.
-3. The first time only, Shizuku asks you to pair using the code shown on that same
-   Developer options screen. It remembers the pairing afterwards.
+Status ketiga izin di bagian atas menu akan berubah menjadi ✓ jika sudah siap.
 
-You don't have to memorise this. If Shizuku isn't running when you open floating-dpad,
-the app shows these steps with a button that takes you straight to Developer options, and
-there's a **How do I start Shizuku?** button in the status card any time you want it.
+## Menjalankan Shizuku, dan menjalankannya lagi setelah reboot
 
-The pad also draws a **red outline** whenever it can't send anything, and the notification
-tells you why — so it never silently does nothing.
+Tanpa komputer atau kabel:
 
-**Tip:** Developer options lets you add a **Wireless debugging** tile to your Quick
-Settings. Put it next to the Floating D-pad tile and the post-reboot routine stays in one
-panel.
+1. **Pengaturan → Opsi pengembang → Debugging nirkabel**, aktifkan. HP harus tersambung ke
+   Wi-Fi. Jika Opsi pengembang belum muncul, buka **Pengaturan → Tentang ponsel** lalu ketuk
+   **Nomor build** sebanyak 7 kali.
+2. Buka **Shizuku** dan ketuk **Start via Wireless debugging**.
+3. Hanya pada pertama kali, Shizuku akan meminta kamu melakukan pairing dengan kode yang
+   ditampilkan di layar Opsi pengembang yang sama. Setelahnya, pairing itu akan diingat.
 
-## Getting the app
+**Tips:** Opsi pengembang memungkinkan kamu menambahkan ubin **Debugging nirkabel** ke
+Pengaturan Cepat, sehingga rutinitas setelah reboot lebih cepat.
 
-on Release tab.
+## Jika ada masalah
 
-## Building it yourself
+- **D-pad muncul tapi tidak ada reaksi:** biasanya Shizuku belum berjalan, atau izinnya belum
+  diberikan. Cek status di menu utama, jalankan Shizuku lagi jika perlu.
+- **D-pad tidak muncul:** pastikan izin tampil di atas aplikasi lain sudah aktif. Di beberapa HP
+  (Xiaomi, Oppo, Vivo, dan sejenisnya) izin tersebut dan izin berjalan di latar belakang harus
+  diaktifkan manual di pengaturan aplikasi.
+- **D-pad hilang setelah berpindah aplikasi:** ketuk **Tampilkan D-pad** lagi di menu utama. Jika
+  sering terjadi, buka **Pengaturan → Aplikasi → Hida Floating D-Pad → Baterai** lalu pilih
+  **Tanpa batasan**.
 
-You'll need JDK 21 and the Android SDK (`compileSdk` 36). The Gradle wrapper jar isn't
-committed, so generate it once:
+## Memperbarui aplikasi
+
+Hapus versi lama sebelum memasang versi baru. APK yang dibangun otomatis memakai kunci
+penanda tangan debug yang berbeda di setiap build, sehingga Android menolak pembaruan di atas
+versi lama. Izin yang sudah diberikan perlu diberikan ulang.
+
+## Membangun sendiri
+
+Kamu membutuhkan JDK 17, Android SDK (`compileSdk` 34), dan Gradle 8.9. Dari folder proyek:
 
 ```bash
-gradle wrapper --gradle-version 8.14.3
+gradle assembleDebug
 ```
 
-then:
-
-```bash
-./gradlew assembleDebug
-```
-
-Android Studio does both for you when it opens the project.
-
----
-
-Working on the code? [AGENTS.md](AGENTS.md) covers how it works internally, and which
-parts are load-bearing and easy to break by accident.
+Hasilnya ada di `app/build/outputs/apk/debug/`. Android Studio juga bisa membuka proyek ini
+langsung.
 
 [Shizuku]: https://shizuku.rikka.app/
-[actions]: https://github.com/justin-reid/floating-dpad/actions
 
-## Credits
-justin-reid https://github.com/justin-reid
-RevelationWH (Hida)
+## Kredit
+
+- justin-reid — https://github.com/justin-reid
+- RevelationWH (Hida)
+- Terinspirasi dari proyek [floating-dpad](https://github.com/justin-reid/floating-dpad)
