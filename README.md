@@ -4,12 +4,12 @@
   <img src="docs/logo.png" width="400" alt="Hida Floating D-Pad">
 </p>
 
-D-pad di layar yang melayang di atas aplikasi apa pun yang sedang kamu pakai dan berfungsi
-seperti remote TV.
-
 <p align="center">
   <img src="docs/screenshot.png" width="300" alt="Tampilan aplikasi">
 </p>
+
+D-pad di layar yang melayang di atas aplikasi apa pun yang sedang kamu pakai dan berfungsi
+seperti remote TV.
 
 Banyak aplikasi Android TV dirancang untuk remote fisik, sehingga sulit atau mustahil
 dioperasikan lewat sentuhan di HP atau tablet. D-pad ini mengirim sinyal tombol remote yang
