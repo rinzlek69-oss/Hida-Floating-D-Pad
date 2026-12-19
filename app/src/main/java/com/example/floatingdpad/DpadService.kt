@@ -68,7 +68,7 @@ class DpadService : Service() {
         }
 
         val handle = TextView(this).apply {
-            text = "≡  geser  ≡"
+            text = "≡  Geser  ≡"
             setTextColor(Color.WHITE); gravity = Gravity.CENTER
             setPadding(0, dp(4), 0, dp(8))
             var sx = 0; var sy = 0; var tx = 0f; var ty = 0f
@@ -87,12 +87,23 @@ class DpadService : Service() {
         container.addView(handle)
 
         fun key(label: String, code: Int?): Button = Button(this).apply {
-            text = label; alpha = 0.9f; minWidth = 0; minimumWidth = 0
-            layoutParams = LinearLayout.LayoutParams(dp(60), dp(56))
+            text = label
+            alpha = 0.9f
+            isAllCaps = false
+            textSize = 13f
+            maxLines = 1
+            includeFontPadding = false
+            minWidth = 0; minimumWidth = 0; minHeight = 0; minimumHeight = 0
+            setPadding(0, 0, 0, 0)
+            gravity = Gravity.CENTER
+            layoutParams = LinearLayout.LayoutParams(dp(64), dp(52)).apply {
+                setMargins(dp(3), dp(3), dp(3), dp(3))
+            }
             setOnClickListener { if (code != null) sendKey(code) else stopSelf() }
         }
         fun row(vararg b: Button) = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
             b.forEach { addView(it) }
         }
 
