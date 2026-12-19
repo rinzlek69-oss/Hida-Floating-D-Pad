@@ -11,11 +11,8 @@
 D-pad di layar yang melayang di atas aplikasi apa pun yang sedang kamu pakai dan berfungsi
 seperti remote TV.
 
-Banyak aplikasi Android TV dirancang khusus untuk remote fisik, sehingga sulit atau bahkan
-tidak bisa dioperasikan lewat sentuhan di HP maupun tablet. D-pad ini mengirimkan sinyal tombol
-remote yang asli, sehingga aplikasi akan merespons persis seperti menggunakan remote sungguhan.
-Aplikasi ini cocok digunakan saat kamu ingin mengakses aplikasi TV seperti TiviMate, MovieBox TV,
-dan aplikasi lainnya.
+Aplikasi Smart TV umumnya dirancang untuk navigasi menggunakan remote control (D-pad), sehingga sulit dioperasikan melalui layar sentuh pada perangkat Android.
+Dengan aplikasi ini, pengguna dapat menavigasi antarmuka aplikasi Smart TV seperti Moviebox TV secara optimal di perangkat Android Mobile.
 
 ## Fitur
 
