@@ -8,6 +8,10 @@
   <img src="docs/screenshot.png" width="300" alt="Tampilan aplikasi">
 </p>
 
+<p align="center">
+  <img src="docs/demo.gif" width="640" alt="Demo penggunaan Hida Floating D-Pad">
+</p>
+
 D-pad di layar yang melayang di atas aplikasi apa pun yang sedang kamu pakai dan berfungsi
 seperti remote TV.
 
