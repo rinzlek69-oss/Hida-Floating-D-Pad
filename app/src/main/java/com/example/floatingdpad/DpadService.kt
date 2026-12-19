@@ -13,7 +13,6 @@ import android.os.Build
 import android.os.IBinder
 import android.view.Gravity
 import android.view.MotionEvent
-import android.view.View
 import android.view.WindowManager
 import android.widget.Button
 import android.widget.LinearLayout
@@ -23,7 +22,8 @@ import java.util.concurrent.Executors
 
 class DpadService : Service() {
     private lateinit var wm: WindowManager
-    private var root: View? = null
+    private var root: LinearLayout? = null
+    private var lp: WindowManager.LayoutParams? = null
     private val exec = Executors.newSingleThreadExecutor()
 
     override fun onBind(intent: Intent?): IBinder? = null
@@ -32,7 +32,13 @@ class DpadService : Service() {
         super.onCreate()
         wm = getSystemService(WINDOW_SERVICE) as WindowManager
         startAsForeground()
+    }
+
+    // Dipanggil setiap tombol "Tampilkan D-pad" ditekan, jadi selalu memunculkan ulang
+    // D-pad di posisi awal walaupun service sudah berjalan.
+    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         showOverlay()
+        return START_STICKY
     }
 
     private fun startAsForeground() {
@@ -49,7 +55,14 @@ class DpadService : Service() {
 
     private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
 
+    private fun removeOverlay() {
+        root?.let { runCatching { wm.removeView(it) } }
+        root = null
+    }
+
     private fun showOverlay() {
+        removeOverlay()
+
         val params = WindowManager.LayoutParams(
             WindowManager.LayoutParams.WRAP_CONTENT,
             WindowManager.LayoutParams.WRAP_CONTENT,
@@ -57,7 +70,10 @@ class DpadService : Service() {
             WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or
                 WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS,
             PixelFormat.TRANSLUCENT
-        ).apply { gravity = Gravity.TOP or Gravity.START; x = dp(24); y = dp(300) }
+        ).apply {
+            gravity = Gravity.TOP or Gravity.START
+            x = dp(24); y = dp(300)
+        }
 
         val container = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
@@ -112,7 +128,8 @@ class DpadService : Service() {
         container.addView(row(key("Menu", 82), key("▼", 20), key("✕", null)))
 
         root = container
-        wm.addView(container, params)
+        lp = params
+        runCatching { wm.addView(container, params) }
     }
 
     private fun sendKey(code: Int) {
@@ -129,7 +146,7 @@ class DpadService : Service() {
     }
 
     override fun onDestroy() {
-        root?.let { runCatching { wm.removeView(it) } }
+        removeOverlay()
         exec.shutdown()
         super.onDestroy()
     }
