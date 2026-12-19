@@ -4,86 +4,88 @@
   <img src="docs/logo.png" width="400" alt="Hida Floating D-Pad">
 </p>
 
+D-pad di layar yang melayang di atas aplikasi apa pun yang sedang kamu pakai dan berfungsi
+seperti remote TV.
+
 <p align="center">
   <img src="docs/screenshot.png" width="300" alt="Tampilan aplikasi">
 </p>
 
-D-pad di layar yang melayang di atas aplikasi apa pun yang sedang kamu pakai dan berfungsi
-seperti remote TV.
-
 Banyak aplikasi Android TV dirancang untuk remote fisik, sehingga sulit atau mustahil
-dioperasikan lewat sentuhan di HP atau tablet. D-pad ini mengirim penekanan tombol remote yang
-asli, sehingga aplikasi merespons persis seperti terhadap remote sungguhan.
+dioperasikan lewat sentuhan di HP atau tablet. D-pad ini mengirim sinyal tombol remote yang
+asli, sehingga aplikasi merespons persis seperti remote sungguhan.
+Aplikasi ini cocok untuk digunakan saat kamu mau mengakses Aplikasi TV seperti TiviMate, Moviebox TV dan aplikasi lainnya.
 
 ## Fitur
 
-- Tombol **Atas, Bawah, Kiri, Kanan, OK, Back, Home, dan Menu**
-- Geser ke mana saja di layar lewat bagian **Geser** di bagian atas D-pad
-- D-pad selalu tetap berada di dalam layar, termasuk saat layar berputar
+- Tombolnya ada **Atas, Bawah, Kiri, Kanan, OK, Back, Home, dan Menu** seperti Remote TV sungguhan.
+- Geser DPAD nya ke mana saja di layar dengan cara tahan tulisan **Geser** di bagian atas D-Pad
+- D-Pad selalu tetap berada di dalam layar, termasuk saat layar berputar
 - Jika D-pad terlepas atau keluar layar, aplikasi memasangnya kembali secara otomatis
 - Tombol **✕** untuk menutup D-pad, dan tombol **Tampilkan D-pad** di menu utama untuk
   memunculkannya lagi di posisi awal
-- Tampilan menu bertema gelap yang menunjukkan status izin dan Shizuku
+- Di tampilan menu menunjukkan status izin dan Shizuku
 
 ## Yang kamu butuhkan
 
 Perangkat Android 8.0 atau lebih baru, dan **[Shizuku]**.
 
-Android tidak mengizinkan aplikasi biasa mengirim penekanan tombol ke aplikasi lain — itu
-operasi yang memerlukan hak istimewa (privileged), dan aplikasi biasa yang terpasang tidak
-bisa melakukannya. Shizuku adalah aplikasi pembantu yang terkenal dan memberikan hak istimewa
-tersebut, tanpa root. Gratis dan tersedia di Play Store.
+Android tidak mengizinkan aplikasi biasa mengirimkan input tombol ke aplikasi lain—tindakan
+tersebut memerlukan hak akses khusus (*privileged*), sehingga aplikasi yang diinstal secara
+biasa tidak bisa melakukannya. Shizuku adalah aplikasi pendamping populer yang menyediakan
+akses tersebut tanpa perlu *root*. Aplikasi ini gratis dan tersedia di Play Store.
 
-Cara menjalankan Shizuku tanpa komputer (lihat di bawah) membutuhkan **Android 11 atau lebih
-baru**.
+Untuk menjalankan Shizuku tanpa komputer (lihat caranya di bawah), diperlukan **Android 11 atau
+lebih baru**.
 
-Hal yang perlu diketahui sejak awal: **Shizuku berhenti setiap kali perangkat di-reboot** dan
-harus dijalankan lagi. Hanya butuh sekitar sepuluh detik dan tidak memerlukan komputer.
+Satu hal yang perlu diingat: **Shizuku akan berhenti setiap kali perangkat di-*restart*** dan
+harus diaktifkan kembali. Prosesnya cuma butuh sekitar sepuluh detik dan tidak memerlukan komputer.
 
-## Pengaturan
+## Penyiapan
 
-1. Pasang [Shizuku] dari Play Store.
+1. Instal [Shizuku] dari Play Store.
 2. Jalankan Shizuku (lihat bagian di bawah).
-3. Pasang Hida Floating D-Pad.
-4. Buka aplikasinya. Di Android 13 ke atas, izinkan notifikasi saat diminta.
+3. Instal Hida Floating D-Pad.
+4. Buka aplikasinya. Pada Android 13 ke atas, izinkan notifikasi saat diminta.
 5. Ketuk **1. Izinkan tampil di atas aplikasi lain**, lalu aktifkan izinnya.
-6. Ketuk **2. Beri izin Shizuku**, lalu izinkan saat Shizuku menanyakan.
+6. Ketuk **2. Beri izin Shizuku**, lalu pilih izinkan saat muncul permintaan dari Shizuku.
 7. Ketuk **3. Tampilkan D-pad**, lalu buka aplikasi yang ingin kamu kendalikan.
 
-Status ketiga izin di bagian atas menu akan berubah menjadi ✓ jika sudah siap.
+Ketiga status izin di bagian atas menu akan berubah menjadi ✓ jika semuanya sudah siap.
 
-## Menjalankan Shizuku, dan menjalankannya lagi setelah reboot
+## Menjalankan Shizuku (dan mengaktifkannya lagi setelah *restart*)
 
 Tanpa komputer atau kabel:
 
-1. **Pengaturan → Opsi pengembang → Debugging nirkabel**, aktifkan. HP harus tersambung ke
-   Wi-Fi. Jika Opsi pengembang belum muncul, buka **Pengaturan → Tentang ponsel** lalu ketuk
-   **Nomor build** sebanyak 7 kali.
+1. Buka **Pengaturan → Opsi pengembang → Debugging nirkabel**, lalu aktifkan. Pastikan HP
+   tersambung ke Wi-Fi. Jika menu Opsi pengembang belum muncul, buka **Pengaturan → Tentang ponsel**
+   lalu ketuk **Nomor build** sebanyak 7 kali.
 2. Buka **Shizuku** dan ketuk **Start via Wireless debugging**.
-3. Hanya pada pertama kali, Shizuku akan meminta kamu melakukan pairing dengan kode yang
-   ditampilkan di layar Opsi pengembang yang sama. Setelahnya, pairing itu akan diingat.
+3. Khusus untuk penggunaan pertama, Shizuku akan meminta kamu melakukan *pairing* dengan kode
+   yang muncul di layar Opsi pengembang. Setelah itu, perangkat akan diingat secara otomatis.
 
-**Tips:** Opsi pengembang memungkinkan kamu menambahkan ubin **Debugging nirkabel** ke
-Pengaturan Cepat, sehingga rutinitas setelah reboot lebih cepat.
+**Tips:** Di Opsi pengembang, kamu bisa menambahkan pintasan (*tile*) **Debugging nirkabel** ke
+Pengaturan Cepat (Quick Settings) agar proses aktivasi ulang setelah *restart* jauh lebih praktis.
 
-## Jika ada masalah
+## Jika ada kendala
 
-- **D-pad muncul tapi tidak ada reaksi:** biasanya Shizuku belum berjalan, atau izinnya belum
-  diberikan. Cek status di menu utama, jalankan Shizuku lagi jika perlu.
-- **D-pad tidak muncul:** pastikan izin tampil di atas aplikasi lain sudah aktif. Di beberapa HP
-  (Xiaomi, Oppo, Vivo, dan sejenisnya) izin tersebut dan izin berjalan di latar belakang harus
-  diaktifkan manual di pengaturan aplikasi.
-- **D-pad hilang setelah berpindah aplikasi:** ketuk **Tampilkan D-pad** lagi di menu utama. Jika
-  sering terjadi, buka **Pengaturan → Aplikasi → Hida Floating D-Pad → Baterai** lalu pilih
+- **D-pad muncul tapi tidak ada respons:** Biasanya karena Shizuku belum aktif atau izinnya belum
+  diberikan. Cek status di menu utama dan jalankan ulang Shizuku jika perlu.
+- **D-pad tidak muncul:** Pastikan izin "tampil di atas aplikasi lain" sudah aktif. Pada beberapa
+  merek HP (seperti Xiaomi, Oppo, Vivo, dan sejenisnya), izin ini serta izin berjalan di latar
+  belakang perlu diaktifkan secara manual di pengaturan aplikasi.
+- **D-pad hilang saat berpindah aplikasi:** Ketuk **Tampilkan D-pad** lagi di menu utama. Jika
+  sering terjadi, buka **Pengaturan → Aplikasi → Hida Floating D-Pad → Baterai**, lalu pilih
   **Tanpa batasan**.
 
 ## Memperbarui aplikasi
 
-Hapus versi lama sebelum memasang versi baru. APK yang dibangun otomatis memakai kunci
-penanda tangan debug yang berbeda di setiap build, sehingga Android menolak pembaruan di atas
-versi lama. Izin yang sudah diberikan perlu diberikan ulang.
+Hapus (*uninstall*) versi lama terlebih dahulu sebelum menginstal versi baru. File APK yang dibuat
+secara otomatis menggunakan kunci tanda tangan (*signing key*) *debug* yang berbeda di setiap
+*build*, sehingga Android akan menolak pembaruan jika langsung ditimpa. Setelah versi baru
+terpasang, izin aplikasi perlu diaktifkan ulang.
 
-## Membangun sendiri
+## Build App kamu sendiri
 
 Kamu membutuhkan JDK 17, Android SDK (`compileSdk` 34), dan Gradle 8.9. Dari folder proyek:
 
@@ -98,6 +100,6 @@ langsung.
 
 ## Kredit
 
-- justin-reid — https://github.com/justin-reid
 - RevelationWH (Hida)
+- justin-reid — https://github.com/justin-reid
 - Terinspirasi dari proyek [floating-dpad](https://github.com/justin-reid/floating-dpad)
