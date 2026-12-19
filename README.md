@@ -11,20 +11,22 @@
 D-pad di layar yang melayang di atas aplikasi apa pun yang sedang kamu pakai dan berfungsi
 seperti remote TV.
 
-Banyak aplikasi Android TV dirancang untuk remote fisik, sehingga sulit atau mustahil
-dioperasikan lewat sentuhan di HP atau tablet. D-pad ini mengirim sinyal tombol remote yang
-asli, sehingga aplikasi merespons persis seperti remote sungguhan.
-Aplikasi ini cocok untuk digunakan saat kamu mau mengakses Aplikasi TV seperti TiviMate, Moviebox TV dan aplikasi lainnya.
+Banyak aplikasi Android TV dirancang khusus untuk remote fisik, sehingga sulit atau bahkan
+tidak bisa dioperasikan lewat sentuhan di HP maupun tablet. D-pad ini mengirimkan sinyal tombol
+remote yang asli, sehingga aplikasi akan merespons persis seperti menggunakan remote sungguhan.
+Aplikasi ini cocok digunakan saat kamu ingin mengakses aplikasi TV seperti TiviMate, MovieBox TV,
+dan aplikasi lainnya.
 
 ## Fitur
 
-- Tombolnya ada **Atas, Bawah, Kiri, Kanan, OK, Back, Home, dan Menu** seperti Remote TV sungguhan.
-- Geser DPAD nya ke mana saja di layar dengan cara tahan tulisan **Geser** di bagian atas D-Pad
-- D-Pad selalu tetap berada di dalam layar, termasuk saat layar berputar
-- Jika D-pad terlepas atau keluar layar, aplikasi memasangnya kembali secara otomatis
-- Tombol **✕** untuk menutup D-pad, dan tombol **Tampilkan D-pad** di menu utama untuk
-  memunculkannya lagi di posisi awal
-- Di tampilan menu menunjukkan status izin dan Shizuku
+- Dilengkapi tombol **Atas, Bawah, Kiri, Kanan, OK, Back, Home, dan Menu** seperti remote TV
+  sungguhan.
+- Pindahkan posisi D-pad ke mana saja di layar dengan menahan tulisan **Geser** di bagian atas.
+- Posisi D-pad akan selalu berada di dalam batas layar, termasuk saat orientasi layar berputar.
+- Jika D-pad tergeser atau keluar dari layar, aplikasi akan mengembalikan posisinya secara otomatis.
+- Tombol **✕** untuk menutup D-pad, serta tombol **Tampilkan D-pad** di menu utama untuk
+  memunculkannya kembali di posisi awal.
+- Menu utama menampilkan status izin dan koneksi Shizuku secara langsung.
 
 ## Yang kamu butuhkan
 
