@@ -76,7 +76,7 @@ Pengaturan Cepat (Quick Settings) agar proses aktivasi ulang setelah *restart* j
 - **D-pad tidak muncul:** Pastikan izin "tampil di atas aplikasi lain" sudah aktif. Pada beberapa
   merek HP (seperti Xiaomi, Oppo, Vivo, dan sejenisnya), izin ini serta izin berjalan di latar
   belakang perlu diaktifkan secara manual di pengaturan aplikasi.
-- **D-pad hilang saat berpindah aplikasi:** Ketuk **Tampilkan D-pad** lagi di menu utama. Jika
+- **D-pad hilang atau berada di luar layar (misalnya setelah layar berputar):** ketuk **Tampilkan D-pad** lagi di menu utama, dan D-pad akan muncul kembali di posisi awal. Jika
   sering terjadi, buka **Pengaturan → Aplikasi → Hida Floating D-Pad → Baterai**, lalu pilih
   **Tanpa batasan**.
 
