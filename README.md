@@ -1,2 +1,3 @@
-# floating-d-pad-
-A floating on-screen D-pad overlay for Android that sends real remote-control key events to whatever app is in the foreground, via Shizuku. Built for using TiviMate on a touchscreen tablet.
+# Floating DPad
+D-pad melayang di layar yang mengirim tombol remote (panah, OK, Back, Home, Menu) ke aplikasi di depan, lewat Shizuku.
+Build: push ke GitHub -> tab Actions -> run terbaru -> Artifacts. Atau jalankan manual lewat "Run workflow".
